@@ -1,6 +1,6 @@
 # 🌸 Digibouquet 
 
-A simplified recreation of the **Digibouquet** web app built using **Next.js, React, and TailwindCSS**.
+A simplified creation of the **Digibouquet** web app built using **Next.js, React, and TailwindCSS**.
 
 Users can create a digital bouquet by selecting flowers and generating a final bouquet arrangement with a celebratory animation.
 
