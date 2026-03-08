@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌸 Digibouquet 
 
-## Getting Started
+A simplified recreation of the **Digibouquet** web app built using **Next.js, React, and TailwindCSS**.
 
-First, run the development server:
+Users can create a digital bouquet by selecting flowers and generating a final bouquet arrangement with a celebratory animation.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This project focuses on **UI recreation, state management, and layout logic** rather than backend storage.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🌼 Flower Selection
+- Choose **6–10 flowers** to create a bouquet.
+- Click flowers to add them to the bouquet.
+- Selected flowers appear as **chips** below the grid.
+- Clicking a chip **removes that flower**.
 
-## Learn More
+### 🌷 Hover Information
+Hovering over a flower shows:
 
-To learn more about Next.js, take a look at the following resources:
+- Flower name
+- Symbolic meaning
+- Birth month
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 💐 Bouquet Generator
+After selecting flowers, the final page:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Automatically arranges flowers into a **fan-shaped bouquet**
+- Displays greenery background
+- Shows the final bouquet layout
 
-## Deploy on Vercel
+### 🎉 Celebration Animation
+Once the bouquet is created:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Confetti animation** plays
+- Final bouquet is revealed
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🛠 Tech Stack
+
+- **Next.js (App Router)**
+- **React**
+- **TypeScript**
+- **TailwindCSS**
+- **React Context API**
+- **react-confetti**
+
+---
+
